@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>3D Rotation</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <audio id="mySong" src="shinchan1.mp3" loop></audio>
+
+    <div class="box">
+        <span style="--i:1;"><img src="img1.jpeg" alt=""></span>
+        <span style="--i:2;"><img src="img2.jpg" alt=""></span>
+        <span style="--i:3;"><img src="img3.jpeg" alt=""></span>
+        <span style="--i:4;"><img src="img4.jpeg" alt=""></span>
+        <span style="--i:5;"><img src="img5.jpg" alt=""></span>
+        <span style="--i:6;"><img src="img6.jpeg" alt=""></span>
+        <span style="--i:7;"><img src="img7.jpg" alt=""></span>
+        <span style="--i:8;"><img src="img8.jpeg" alt=""></span>
+        <span style="--i:9;"><img src="img9.jpeg" alt=""></span>
+        <span style="--i:10;"><img src="img10.jpg" alt=""></span>
+    </div>
+
+    <script>
+        window.addEventListener("click", () => {
+            let song = document.getElementById("mySong");
+            song.play();
+        });
+    </script>
+
+</body>
+</html>
